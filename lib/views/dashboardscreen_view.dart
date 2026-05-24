@@ -13,7 +13,7 @@ class DashboardscreenView extends StatefulWidget {
 
 class _DashboardscreenViewState extends State<DashboardscreenView> {
   int _selectedIndex = 0;
-  
+
   // FIX: Marked the list as final for better performance
   final List<Widget> bottomScreenLst = [
     const ArithmeticscreenView(),
@@ -25,7 +25,13 @@ class _DashboardscreenViewState extends State<DashboardscreenView> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text("Dashboard"), centerTitle: true),
+      appBar: AppBar(
+        title: const Text(
+          "Dashboard",
+          style: TextStyle(fontFamily: 'OpenSans-Bold', fontSize: 30),
+        ),
+        centerTitle: true,
+      ),
       bottomNavigationBar: BottomNavigationBar(
         type: BottomNavigationBarType.fixed,
         items: const [
@@ -35,9 +41,9 @@ class _DashboardscreenViewState extends State<DashboardscreenView> {
             icon: Icon(Icons.numbers),
             label: "Palindrome",
           ),
-          BottomNavigationBarItem(icon: Icon(Icons.interests), label: "SI"),
+          BottomNavigationBarItem(icon: Icon(Icons.percent), label: "SI"),
         ],
-        backgroundColor: const Color.fromARGB(255, 15, 53, 17),
+        backgroundColor: const Color.fromARGB(255, 29, 14, 192),
         selectedItemColor: Colors.white,
         unselectedItemColor: Colors.black,
         currentIndex: _selectedIndex,
