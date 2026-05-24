@@ -1,3 +1,4 @@
+import 'package:classwork4/theme/theme_data.dart';
 import 'package:classwork4/views/dashboardscreen_view.dart';
 import 'package:flutter/material.dart';
 
@@ -9,7 +10,7 @@ class App extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
 
-      // theme: ,
+      theme: getApplicationTheme() ,
       home: DashboardscreenView(),
     );
   }

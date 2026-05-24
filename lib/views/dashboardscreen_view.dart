@@ -43,7 +43,7 @@ class _DashboardscreenViewState extends State<DashboardscreenView> {
           ),
           BottomNavigationBarItem(icon: Icon(Icons.percent), label: "SI"),
         ],
-        backgroundColor: const Color.fromARGB(255, 29, 14, 192),
+        backgroundColor: const Color(0xFFff2000),
         selectedItemColor: Colors.white,
         unselectedItemColor: Colors.black,
         currentIndex: _selectedIndex,
